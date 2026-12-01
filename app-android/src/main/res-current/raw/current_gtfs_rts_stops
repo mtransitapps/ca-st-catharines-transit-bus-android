@@ -324,7 +324,7 @@
 390,'390','Facer St + Concorde Ave',43.17548,-79.22619,2,1507613
 391,'391','Facer St + Sherbourne St',43.17599,-79.22472,1,1507614
 392,'392','Augusta Av + Garnet St',43.17842,-79.22430,2,1507615
-393,'393','Oblate St + Carlton St',43.18100,-79.22404,2,1507616
+393,'393','Oblate St + Carlton St',43.18077,-79.22398,2,1507616
 394,'394','Carlton St + Niagara St',43.18026,-79.22662,1,53435
 396,'396','Niagara St + Laura Secord SS',43.18351,-79.22555,1,1507618
 397,'397','Niagara St + Meadowbrook Cr',43.18622,-79.22562,2,1507640
@@ -510,8 +510,8 @@
 603,'603','Glenridge Ave + Ridgewood Rd',43.15023,-79.24014,2,48689
 604,'604','Glenridge Ave + Downing St',43.15186,-79.24036,2,48690
 605,'605','Glenridge Ave + Westchester Cr',43.15463,-79.24187,2,48691
-606,'606','Westchester Cr + St Paul St',43.15525,-79.24528,1,48692
-607,'607','Queenston St + Riordon St',43.16251,-79.23867,1,1511486
+606,'606','Westchester Cr + St Paul St',43.15528,-79.24529,1,48692
+607,'607','Queenston St + Riordon St',43.16248,-79.23865,1,1511486
 608,'608','Queenston St + Calvin St',43.16293,-79.23736,1,1511487
 610,'610','Queenston St + Oakdale Ave',43.16332,-79.23186,1,51579
 612,'612','Queenston St + Richmond Av',43.16196,-79.22630,1,51602
@@ -561,7 +561,7 @@
 672,'672','Vine St + Southdale Dr',43.19545,-79.23115,1,52509
 673,'673','Vine St + Linwell Rd',43.19807,-79.23125,1,52531
 674,'674','Vine St + Rosemount Ave',43.19963,-79.23133,1,52532
-675,'675','Vine St + Glenview Ave',43.20245,-79.23142,2,52533
+675,'675','Vine St + Glenview Ave',43.20239,-79.23142,2,52533
 676,'676','Vine St + Preston Dr',43.20402,-79.23152,1,52534
 678,'678','Vine St + Parnell Rd',43.20670,-79.23161,1,52536
 681,'681','Vine St + Parnell Rd',43.20668,-79.23183,1,52537
@@ -687,8 +687,8 @@
 838,'838','Glenridge Ave + E Academic Complex',43.11814,-79.24312,1,54399
 839,'839','Glenridge Ave + Hotel Dieu Shaver Hosp',43.12218,-79.24332,1,54422
 840,'840','Glenridge Ave + Woodside Dr',43.12894,-79.23859,1,54423
-841,'841','Glenridge Ave + Victor Blvd',43.13119,-79.23885,2,54424
-842,'842','Glenridge Ave + Glendale Ave',43.13401,-79.23889,1,53717
+841,'841','Glenridge Ave + Victor Blvd',43.13120,-79.23877,2,54424
+842,'842','Glenridge Ave + Glendale Ave',43.13394,-79.23886,1,53717
 844,'844','Glenridge Ave + Larchwood Dr',43.13631,-79.23902,1,54425
 845,'845','Glenridge Ave + Oakridge Ave',43.13809,-79.23907,1,54426
 846,'846','Westchester Cr + Hwy 406',43.15686,-79.23830,1,54427
@@ -813,6 +813,9 @@
 987,'987','Front St + Clairmont St',43.12367,-79.20074,1,55510
 990,'990','Albert St + Queen St',43.12487,-79.20487,2,55513
 991,'991','Queen St + Ann St',43.12670,-79.20509,2,55514
+992,'992','Queen St + Water St',43.12798,-79.20520,2,55515
+993,'993','Queen St + St Davids Rd',43.12938,-79.20526,2,55516
+994,'994','Townline Rd + St Davids Rd',43.12985,-79.20886,2,55540
 996,'996','St Davids Rd + Allanburg Rd S',43.12798,-79.21346,2,55542
 997,'997','St Davids Rd + Burleigh Hl Dr',43.12736,-79.21509,2,55543
 999,'999','3401 Schmon Pkwy',43.11337,-79.23867,2,56501
@@ -864,6 +867,9 @@
 1075,'1075','Glenridge Ave + John MacDonell St',43.11975,-79.24322,1,54400
 1078,'1078','99 Merritt St',43.13622,-79.20493,1,51637
 1101,'1101','Pine St N + Ann St',43.12672,-79.20323,2,55575
+1102,'1102','Pine St N + Water St',43.12810,-79.20332,2,55576
+1103,'1103','Pine St N + St Davids Rd',43.12931,-79.20337,1,55577
+1104,'1104','St Davids Rd + Queen St N',43.12950,-79.20507,1,55578
 1112,'1112','Linwell Rd + Geneva Street',43.19381,-79.24229,2,1512259
 1188,'1188','Riordon St + Division St',43.16150,-79.23862,1,1511485
 1189,'1189','Queenston St + Church St',43.16338,-79.23530,1,48912
@@ -898,6 +904,7 @@
 1229,'1229','Niagara St + Tecumseh St',43.20529,-79.21998,2,54519
 1230,'1230','Wood St + Geneva St',43.17906,-79.24012,2,52476
 1231,'1231','Lakeshore Rd + Vine Street',43.20980,-79.23255,1,48811
+1233,'1233','St Davids Rd + West St',43.12960,-79.20692,1,55600
 1236,'1236','Grantham Ave + Grantham Ave Pk',43.19585,-79.22136,1,50702
 1237,'1237','Fairview Mall + Cibc Bank',43.17664,-79.24241,2,51547
 1238,'1238','Grantham Ave + Linwell Plz',43.20051,-79.22138,1,50578
@@ -923,6 +930,7 @@
 1285,'1285','Glenridge Ave + E Academic Crosswalk',43.11884,-79.24345,1,1513290
 1286,'1286','Schmon Pkwy + The Lofts',43.11478,-79.23881,2,56500
 1287,'1287','Westchester Cr + Oakdale Ave',43.15850,-79.22870,2,54614
+1290,'1290','Townline Rd W + Queen St N',43.13092,-79.20577,2,55538
 1294,'1294','3460 Schmon Pkwy',43.11338,-79.23859,2,56475
 1295,'1295','Lakeport Rd + Eden SS',43.19007,-79.25319,1,1507488
 1296,'1296','Confederation Av + Collier Rd',43.11010,-79.21559,2,56534
